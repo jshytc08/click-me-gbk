@@ -1,26 +1,67 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/styles.css">
-    <title>Click Me</title>
-</head>
-<body>
-    <div class="container">
-        <div class="banner-gif">
-            <img id="banner" src="images/sad-face.gif" alt="banner" />
+<!doctype html>
+<html lang="fil">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f8eee9" />
+    <meta
+      name="description"
+      content="A little apology, a little lambing. A sweet note for someone special."
+    />
+    <link rel="icon" href="images/heart.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <title>Galit ka ba? · A little lambing</title>
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="brand">
+        <span aria-hidden="true">♡</span> a little lambing
+      </header>
+      <article class="card" aria-labelledby="question-heading">
+        <p class="eyebrow">JUST BETWEEN US</p>
+        <div class="illustration">
+          <img
+            id="banner"
+            src="images/sad-face.gif"
+            alt="A sad character asking for a little understanding"
+            width="240"
+            height="240"
+          />
+        </div>
+        <p class="little-note" id="little-note">May tanong lang ako…</p>
+        <h1 id="question-heading">Galit ka ba?</h1>
+        <p class="description" id="description">
+          Okay lang maging honest. Nandito lang ako, ready makinig.
+        </p>
+        <div id="interaction" hidden>
+          <div class="buttons" id="choices">
+            <button class="button secondary" id="yes-button" type="button">
+              Oo, medyo</button
+            ><button class="button primary" id="no-button" type="button">
+              Hindi na ♡
+            </button>
           </div>
-          <h1 id="question-heading">Galit ka ba?</h1>
-          <div class="buttons">
-            <button id="yes-button">Yes</button>
-            <button id="no-button">No</button>
-          </div>
-          <div class="message">
-            <h2 id="success-message">Yehey, di na sya galit &#128536;</h2>
-            <h3 id="love-message">I love you mahal &#128538;&#128538;</h3>
-          </div>
-    </div>
-    <script src="js/script.js"></script>
-</body>
+          <p
+            class="response"
+            id="response"
+            role="status"
+            aria-live="polite"
+            aria-atomic="true"
+          ></p>
+          <button class="text-button" id="reset-button" type="button" hidden>
+            Ulit tayo? ↻
+          </button>
+        </div>
+        <p class="response" id="fallback">
+          Sorry, mahal. Your feelings matter. Enable JavaScript to reply to this
+          little note.
+        </p>
+        <div class="card-footer">
+          ✧ &nbsp; A little patience. A lot of love.
+        </div>
+      </article>
+      <footer class="page-footer">Made with love, for you. ♡</footer>
+    </main>
+  </body>
 </html>

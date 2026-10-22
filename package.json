@@ -1,0 +1,19 @@
+{
+  "name": "a-little-lambing",
+  "version": "2.0.0",
+  "private": true,
+  "description": "A small, accessible Taglish apology page",
+  "scripts": {
+    "dev": "http-server . -a 127.0.0.1 -p 4387 -c-1",
+    "format": "prettier --write .",
+    "check": "prettier --check . && node --check js/script.js && playwright test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.64.1",
+    "http-server": "^14.1.1",
+    "prettier": "^3.9.10"
+  }
+}

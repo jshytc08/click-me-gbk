@@ -34,3 +34,9 @@ Original GIFs live in `images/`; reduced motion uses `heart.svg`. Keep alt text 
 Serve `index.html`, `css/`, `js/`, `fonts/`, and `images/` on any static host, including GitHub Pages. No build or environment variables are required. Relative asset paths support repository subpaths.
 
 See [architecture](docs/architecture.md), [verification](docs/verification.md), [agent instructions](AGENTS.md), and [changelog](CHANGELOG.md). Existing licensing is in [LICENSE](LICENSE).
+
+## GitHub Pages
+
+The repository currently publishes `main` from `/` at https://jshytc08.github.io/click-me-gbk/. Keep **Settings → Pages → Build and deployment → Deploy from a branch → main → / (root)**. The `.nojekyll` marker serves the site as static files. New local commits appear there only after they are pushed to `main` and GitHub finishes deployment.
+
+All asset URLs stay relative so scripts, GIFs, the favicon, and CSS font URLs work under `/click-me-gbk/`. `npm run check` stages public assets with `npm run build` and runs browser tests against that project subpath as well as the root preview. `dist/` is generated verification output and stays ignored; branch deployment uses the root source files.

@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "http-server . -a 127.0.0.1 -p 4387 -c-1",
     "format": "prettier --write .",
-    "check": "prettier --check . && node --check js/notes.js && node --check js/script.js && playwright test"
+    "check": "prettier --check . && node --check js/notes.js && node --check js/script.js && npm run build && playwright test",
+    "build": "node scripts/build-pages.js"
   },
   "engines": {
     "node": ">=22"

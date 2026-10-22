@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a static Pages marker and project-subpath browser coverage for the existing GitHub Pages branch deployment.
+
 - Refined the love-letter layout with local Lora/Manrope typography, compact artwork, consistent spacing, and inset apology notes.
 
 - Added 1,000 distinct Taglish apology variations, bringing the library to 1,003 notes.

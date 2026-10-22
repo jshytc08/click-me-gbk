@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Refined the love-letter layout with local Lora/Manrope typography, compact artwork, consistent spacing, and inset apology notes.
+
 - Added 1,000 distinct Taglish apology variations, bringing the library to 1,003 notes.
 - Shuffle without replacement, preserve progress through replay, and avoid immediate repeats between cycles.
 - Verify two full cycles on desktop and mobile; isolate tests from the running preview.

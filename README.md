@@ -27,8 +27,10 @@ Click “Oo, medyo” to draw a random note without replacement. All 1,003 notes
 
 ## Customize and deploy
 
-Edit initial copy in `index.html`, the 1,003 notes in `js/notes.js`, and presentation in `css/styles.css`. Original GIFs live in `images/`; reduced motion uses `heart.svg`. Keep alt text aligned with replacement artwork.
+Edit initial copy in `index.html`, the 1,003 notes in `js/notes.js`, and presentation in `css/styles.css`. Typography uses locally hosted Lora and Manrope variable fonts; their SIL Open Font Licenses are included under `fonts/`. The ivory stationery layout uses compact artwork, a clear type hierarchy, and an inset panel for longer notes.
 
-Serve `index.html`, `css/`, `js/`, and `images/` on any static host, including GitHub Pages. No build or environment variables are required. Relative asset paths support repository subpaths.
+Original GIFs live in `images/`; reduced motion uses `heart.svg`. Keep alt text aligned with replacement artwork.
+
+Serve `index.html`, `css/`, `js/`, `fonts/`, and `images/` on any static host, including GitHub Pages. No build or environment variables are required. Relative asset paths support repository subpaths.
 
 See [architecture](docs/architecture.md), [verification](docs/verification.md), [agent instructions](AGENTS.md), and [changelog](CHANGELOG.md). Existing licensing is in [LICENSE](LICENSE).

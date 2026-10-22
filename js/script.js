@@ -5,24 +5,44 @@ const response = element("response");
 const reset = element("reset-button");
 const choices = element("choices");
 const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
-const replies = [
-  "Sorry, mahal. Salamat sa pagiging honest. Makikinig ako.",
-  "Take your time. Hindi mo kailangang maging okay agad.",
-  "Mahalaga sa akin ang nararamdaman mo. Nandito lang ako.",
-];
-let replyIndex = 0;
+let remainingNotes = [];
+let lastNote;
+
+function nextNote() {
+  if (remainingNotes.length === 0) {
+    remainingNotes = [...apologyNotes];
+    for (let i = remainingNotes.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [remainingNotes[i], remainingNotes[j]] = [
+        remainingNotes[j],
+        remainingNotes[i],
+      ];
+    }
+    // Avoid an immediate repeat where two shuffled cycles meet.
+    const end = remainingNotes.length - 1;
+    if (remainingNotes.length > 1 && remainingNotes[end] === lastNote) {
+      [remainingNotes[0], remainingNotes[end]] = [
+        remainingNotes[end],
+        remainingNotes[0],
+      ];
+    }
+  }
+  lastNote = remainingNotes.pop();
+  return lastNote;
+}
+
 let currentImage = "sad-face";
 let currentAlt = banner.alt;
 function setImage(name, alt) {
   currentImage = name;
   currentAlt = alt;
-  banner.src = motion.matches ? "images/heart.svg" : `images/${name}.gif`;
+  const source = motion.matches ? "images/heart.svg" : `images/${name}.gif`;
+  if (banner.getAttribute("src") !== source) banner.src = source;
   banner.alt = motion.matches ? "A heart, sent with love" : alt;
 }
 element("yes-button").addEventListener("click", () => {
   setImage("yes", "A character offering a heartfelt apology");
-  response.textContent = replies[replyIndex];
-  replyIndex = (replyIndex + 1) % replies.length;
+  response.textContent = nextNote();
   reset.hidden = false;
 });
 element("no-button").addEventListener("click", () => {
@@ -37,7 +57,6 @@ element("no-button").addEventListener("click", () => {
   reset.focus();
 });
 reset.addEventListener("click", () => {
-  replyIndex = 0;
   setImage("sad-face", "A sad character asking for a little understanding");
   element("little-note").textContent = "May tanong lang ako…";
   element("question-heading").textContent = "Galit ka ba?";

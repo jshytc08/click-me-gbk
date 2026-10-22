@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Added 1,000 distinct Taglish apology variations, bringing the library to 1,003 notes.
+- Shuffle without replacement, preserve progress through replay, and avoid immediate repeats between cycles.
+- Verify two full cycles on desktop and mobile; isolate tests from the running preview.
+
 ## 2.0.0
 
 - Responsive redesign with warm colors, local typography, and consistent controls.

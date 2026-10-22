@@ -1,7 +1,7 @@
 const { defineConfig, devices } = require("@playwright/test");
 module.exports = defineConfig({
   testDir: "./tests",
-  use: { baseURL: "http://127.0.0.1:4387" },
+  use: { baseURL: "http://127.0.0.1:4388" },
   projects: [
     { name: "desktop", use: { ...devices["Desktop Chrome"] } },
     {
@@ -10,8 +10,8 @@ module.exports = defineConfig({
     },
   ],
   webServer: {
-    command: "npm run dev",
-    url: "http://127.0.0.1:4387",
+    command: "npx http-server . -a 127.0.0.1 -p 4388 -c-1",
+    url: "http://127.0.0.1:4388",
     reuseExistingServer: false,
   },
 });

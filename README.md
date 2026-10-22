@@ -23,9 +23,11 @@ npm run format
 
 Checks cover formatting, JavaScript syntax, and desktop/mobile browser behavior: repeated replies, celebration, replay, focus, reduced motion, and the JavaScript-disabled fallback.
 
+Click “Oo, medyo” to draw a random note without replacement. All 1,003 notes appear before a new shuffled cycle begins, with no immediate repeat between cycles. Replay resets the screen while preserving the current cycle; a page reload starts fresh. The 1,000 new notes pair 50 apology statements with 20 supportive follow-ups.
+
 ## Customize and deploy
 
-Edit initial copy in `index.html`, replies in `js/script.js`, and presentation in `css/styles.css`. Original GIFs live in `images/`; reduced motion uses `heart.svg`. Keep alt text aligned with replacement artwork.
+Edit initial copy in `index.html`, the 1,003 notes in `js/notes.js`, and presentation in `css/styles.css`. Original GIFs live in `images/`; reduced motion uses `heart.svg`. Keep alt text aligned with replacement artwork.
 
 Serve `index.html`, `css/`, `js/`, and `images/` on any static host, including GitHub Pages. No build or environment variables are required. Relative asset paths support repository subpaths.
 

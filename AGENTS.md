@@ -17,3 +17,7 @@ Automatically commit completed authorized work without another confirmation. Fir
 ## Graphify
 
 When the user types `/graphify`, read and follow the installed `~/.codex/skills/graphify/SKILL.md` before other work.
+
+## Project Context
+
+For project status, session history, related work, or "save progress", read the Project Context routing file at `C:/Users/DESKTOP/Documents/Personal Projects/Project Context/AGENTS.md` and follow its route for this workspace. Keep these workspace instructions in effect.
